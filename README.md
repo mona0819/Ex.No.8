@@ -57,7 +57,8 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 
 A beautiful sunset landscape containing snow-covered mountains, a calm lake, pine trees, and a colorful sky.
 
-https://chatgpt.com/s/i_6b18ff45c0c881918abbd818a29a70ec
+<img width="372" height="308" alt="nature-reference" src="https://github.com/user-attachments/assets/c615000f-0587-48ff-8c4d-7c8cb57a7b58" />
+
 ### B. Basic Prompt
 
 ```text
@@ -77,7 +78,8 @@ lighting, colorful clouds, and realistic details.
 
 ### D. Generated Image
 
-https://chatgpt.com/s/i_6b18ff6019cc8191a3f66d8a0a7c9df6
+<img width="346" height="308" alt="nature-generated" src="https://github.com/user-attachments/assets/7d6052aa-4b8e-414d-b322-1c6f09c6184a" />
+
 
 ### E. Comparison Report
 
@@ -102,7 +104,8 @@ The generated image closely matches the reference image in terms of colors, ligh
 
 A cute grey and white kitten sitting near a window with sunlight and a green potted plant in the background.
 
-https://chatgpt.com/s/i_6b18ff7868bc8191814e2d8f7c808c0f
+<img width="354" height="308" alt="kitten-reference" src="https://github.com/user-attachments/assets/bde85230-574e-4463-aaa9-956d2ddf54be" />
+
 
 ### B. Basic Prompt
 
@@ -124,7 +127,7 @@ lighting and detailed textures.
 
 ### D. Generated Image
 
-https://chatgpt.com/s/i_6b18ff86f34481919a4528b1d405dd6a
+<img width="364" height="308" alt="kitten-generated" src="https://github.com/user-attachments/assets/4b264561-e8ec-4399-a9e7-c4be523e4dfa" />
 
 ### E. Comparison Report
 
