@@ -51,7 +51,7 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
 
-## 4. Image 1: Nature Landscape
+## Image 1: Nature Landscape
 
 ### A. Reference 
 
@@ -99,7 +99,7 @@ The generated image closely matches the reference image in terms of colors, ligh
 
 ---
 
-## 5. Image 2: Cute Kitten
+## Image 2: Cute Kitten
 
 ### A. Reference Image
 
@@ -146,7 +146,7 @@ The generated image closely resembles the reference image. The kitten's appearan
 
 ---
 
-## 6. Overall Comparison
+## Overall Comparison
 
 | Criteria | Nature Landscape | Cute Kitten |
 |---|---|---|
@@ -157,11 +157,11 @@ The generated image closely resembles the reference image. The kitten's appearan
 | Composition | Similar | Similar |
 | Overall Quality | Good | Good |
 
-## 7. Result
+## Result
 
 Thus, the experiment was successfully performed using DALL·E through ChatGPT. Two image concepts, Nature Landscape and Cute Kitten, were selected and analyzed. Basic prompts were created and refined with additional visual details to generate similar images. The generated outputs were compared with the reference images, demonstrating that detailed and well-structured prompts improve image quality and visual similarity.
 
-## 8. Conclusion
+## Conclusion
 
 The experiment demonstrates the importance of prompt engineering in text-to-image generation. By identifying the key features of reference images and refining prompts with specific details, DALL·E can generate visually similar images. Prompt refinement helps improve image quality, accuracy, and overall output.
 
