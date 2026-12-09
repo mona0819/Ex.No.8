@@ -1,7 +1,7 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date :
-# Reg. No. 
+# Date : 09.12.2026
+# Reg. No.: 212225230182
 
 ## Aim:
 To demonstrate the ability of text-to-image generation tools to reproduce an existing image by crafting precise prompts. The goal is to identify key elements within the image and use these details to generate an image as close as possible to the original.
@@ -51,5 +51,118 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
 
+## 4. Image 1: Nature Landscape
 
-## IMAGES: (CHOOSE ANY TWO BELOW AND REPRODUCE)
+### A. Reference Image
+
+A beautiful sunset landscape containing snow-covered mountains, a calm lake, pine trees, and a colorful sky.
+
+![Nature Landscape Reference](images/nature-reference.png)
+
+### B. Basic Prompt
+
+```text
+A sunset over mountains.
+```
+
+### C. Refined Prompt
+
+```text
+Generate a realistic nature landscape showing
+a beautiful sunset over snow-capped mountains.
+Include a calm lake reflecting the golden orange
+and pink sky, green pine trees along the shore,
+and rocks in the foreground. Use warm sunset
+lighting, colorful clouds, and realistic details.
+```
+
+### D. Generated Image
+
+**Tool Used:** DALL·E
+
+![Generated Nature Landscape](images/nature-generated.png)
+
+### E. Comparison Report
+
+| Feature | Reference Image | Generated Image |
+|---|---|---|
+| Subject | Mountain landscape | Mountain landscape |
+| Colors | Orange, pink and blue | Orange, pink and blue |
+| Lighting | Sunset lighting | Warm sunset lighting |
+| Background | Mountains and trees | Mountains and trees |
+| Composition | Lake in foreground | Lake in foreground |
+| Style | Realistic | Realistic |
+
+**Observation:**
+
+The generated image closely matches the reference image in terms of colors, lighting, background, and composition. Minor differences are observed in cloud patterns and landscape details.
+
+---
+
+## 5. Image 2: Cute Kitten
+
+### A. Reference Image
+
+A cute grey and white kitten sitting near a window with sunlight and a green potted plant in the background.
+
+![Cute Kitten Reference](images/kitten-reference.png)
+
+### B. Basic Prompt
+
+```text
+A cute kitten sitting near a window.
+```
+
+### C. Refined Prompt
+
+```text
+Generate a realistic image of a cute grey and
+white tabby kitten sitting on a soft blanket
+near a window. The kitten should have large
+expressive eyes and soft fur. Include warm
+sunlight falling on the kitten and a green
+potted plant in the background. Use natural
+lighting and detailed textures.
+```
+
+### D. Generated Image
+
+**Tool Used:** DALL·E
+
+![Generated Cute Kitten](images/kitten-generated.png)
+
+### E. Comparison Report
+
+| Feature | Reference Image | Generated Image |
+|---|---|---|
+| Subject | Cute kitten | Cute kitten |
+| Colors | Grey and white | Grey and white |
+| Lighting | Natural sunlight | Warm sunlight |
+| Background | Window and plant | Window and plant |
+| Composition | Kitten in center | Kitten in center |
+| Style | Realistic | Realistic |
+
+**Observation:**
+
+The generated image closely resembles the reference image. The kitten's appearance, background, lighting, and overall composition are well represented. Minor differences may occur in fur patterns and facial details.
+
+---
+
+## 6. Overall Comparison
+
+| Criteria | Nature Landscape | Cute Kitten |
+|---|---|---|
+| Subject Accuracy | High | High |
+| Color Similarity | High | High |
+| Lighting Similarity | High | High |
+| Background Similarity | High | High |
+| Composition | Similar | Similar |
+| Overall Quality | Good | Good |
+
+## 7. Result
+
+Thus, the experiment was successfully performed using DALL·E through ChatGPT. Two image concepts, Nature Landscape and Cute Kitten, were selected and analyzed. Basic prompts were created and refined with additional visual details to generate similar images. The generated outputs were compared with the reference images, demonstrating that detailed and well-structured prompts improve image quality and visual similarity.
+
+## 8. Conclusion
+
+The experiment demonstrates the importance of prompt engineering in text-to-image generation. By identifying the key features of reference images and refining prompts with specific details, DALL·E can generate visually similar images. Prompt refinement helps improve image quality, accuracy, and overall output.
