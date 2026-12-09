@@ -57,8 +57,7 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 
 A beautiful sunset landscape containing snow-covered mountains, a calm lake, pine trees, and a colorful sky.
 
-![Nature Landscape Reference](images/nature-reference.png)
-
+https://chatgpt.com/s/i_6b18ff45c0c881918abbd818a29a70ec
 ### B. Basic Prompt
 
 ```text
@@ -78,9 +77,7 @@ lighting, colorful clouds, and realistic details.
 
 ### D. Generated Image
 
-**Tool Used:** DALL·E
-
-![Generated Nature Landscape](images/nature-generated.png)
+https://chatgpt.com/s/i_6b18ff6019cc8191a3f66d8a0a7c9df6
 
 ### E. Comparison Report
 
@@ -105,7 +102,7 @@ The generated image closely matches the reference image in terms of colors, ligh
 
 A cute grey and white kitten sitting near a window with sunlight and a green potted plant in the background.
 
-![Cute Kitten Reference](images/kitten-reference.png)
+https://chatgpt.com/s/i_6b18ff7868bc8191814e2d8f7c808c0f
 
 ### B. Basic Prompt
 
@@ -127,9 +124,7 @@ lighting and detailed textures.
 
 ### D. Generated Image
 
-**Tool Used:** DALL·E
-
-![Generated Cute Kitten](images/kitten-generated.png)
+https://chatgpt.com/s/i_6b18ff86f34481919a4528b1d405dd6a
 
 ### E. Comparison Report
 
@@ -167,12 +162,3 @@ Thus, the experiment was successfully performed using DALL·E through ChatGPT. T
 
 The experiment demonstrates the importance of prompt engineering in text-to-image generation. By identifying the key features of reference images and refining prompts with specific details, DALL·E can generate visually similar images. Prompt refinement helps improve image quality, accuracy, and overall output.
 
-Experiment/
-│
-├── README.md
-│
-└── images/
-    ├── nature-reference.png
-    ├── nature-generated.png
-    ├── kitten-reference.png
-    └── kitten-generated.png
