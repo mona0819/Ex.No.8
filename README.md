@@ -53,17 +53,18 @@ By using detailed and well-crafted prompts, text-to-image generation models can 
 
 ## 4. Image 1: Nature Landscape
 
-### A. Reference Image
+### A. Reference 
 
 A beautiful sunset landscape containing snow-covered mountains, a calm lake, pine trees, and a colorful sky.
-
-<img width="372" height="308" alt="nature-reference" src="https://github.com/user-attachments/assets/c615000f-0587-48ff-8c4d-7c8cb57a7b58" />
 
 ### B. Basic Prompt
 
 ```text
 A sunset over mountains.
 ```
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-09 at 12 55 33 PM" src="https://github.com/user-attachments/assets/269cea61-7d76-4a5d-aac3-22e7519a352f" />
+
 
 ### C. Refined Prompt
 
@@ -104,14 +105,13 @@ The generated image closely matches the reference image in terms of colors, ligh
 
 A cute grey and white kitten sitting near a window with sunlight and a green potted plant in the background.
 
-<img width="354" height="308" alt="kitten-reference" src="https://github.com/user-attachments/assets/bde85230-574e-4463-aaa9-956d2ddf54be" />
-
 
 ### B. Basic Prompt
 
 ```text
 A cute kitten sitting near a window.
 ```
+<img width="1312" height="1199" alt="WhatsApp Image 2026-12-09 at 12 57 12 PM" src="https://github.com/user-attachments/assets/1dbe24e8-a83f-4e73-9357-92b60779a155" />
 
 ### C. Refined Prompt
 
