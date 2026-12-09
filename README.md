@@ -166,3 +166,13 @@ Thus, the experiment was successfully performed using DALL·E through ChatGPT. T
 ## 8. Conclusion
 
 The experiment demonstrates the importance of prompt engineering in text-to-image generation. By identifying the key features of reference images and refining prompts with specific details, DALL·E can generate visually similar images. Prompt refinement helps improve image quality, accuracy, and overall output.
+
+Experiment/
+│
+├── README.md
+│
+└── images/
+    ├── nature-reference.png
+    ├── nature-generated.png
+    ├── kitten-reference.png
+    └── kitten-generated.png
